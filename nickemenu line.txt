@@ -1,0 +1,2 @@
+This line is to include photoframe in nickelmenu:
+menu_item :main :Photo Frame :cmd_spawn :quiet :/bin/sh -c "tr -d '\r' < /mnt/onboard/.adds/photoframe/photoframe.sh | /bin/sh"
