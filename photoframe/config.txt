@@ -1,0 +1,26 @@
+# ==========================================
+# PHOTO FRAME CONFIGURATION FILE
+# ==========================================
+
+# Time in seconds each picture stays on screen (e.g., 10, 30, 60)
+time_seconds=60
+
+# Show pictures in random order: true or false
+random_order=true
+
+# Screen brightness percentage: 0 to 100 (leave empty or -1 to keep current Kobo brightness)
+# Note: Natural/Warm light is automatically set to 0 to keep colors accurate
+brightness=0
+
+# Screen rotation in degrees: 0 (portrait), 90 (landscape right), 180 (inverted), 270 (landscape left)
+# (Currently ignored by the script)
+rotate=90
+
+# ==========================================
+# DEVICE & NOTES (Kobo Clara Colour)
+# ==========================================
+# - Native Screen Resolution: 1072 x 1448 pixels (portrait) or 1448 x 1072 (landscape)
+# - Supported image formats inside pictures/: .jpg, .jpeg, .png
+# - Images are automatically scaled and centered to fit the screen
+# - Changes in this file take effect the next time you launch Photo Frame
+# - To exit the photo frame: press the power button once (reboots back to Kobo UI)
