@@ -53,8 +53,8 @@ Create the following directory structure inside your Kobo's onboard storage (`/m
 ## Installation
 
 1. **Prerequisites:** Make sure **NickelMenu** is installed on your Kobo Clara Colour.
-2. **Download FBInk:** Obtain a static `fbink` binary compiled with image/color support for MediaTek Kobo devices (chip `393` / MTK) from NiLuJe's GitHub Actions builds (tested with `FBInk-Kobo-c5235d1.tar.gz`). *(Note: Older versions `<= v1.25.0` or KOReader's bundled binary will not work).*
-3. **Copy Files:** Place `photoframe.sh`, `fbink`, `config.txt`, and your `pictures/` folder into `/mnt/onboard/.adds/photoframe/`.
+2. **Copy Files:** Place `.aads` folder into the root of your kobo reader
+3. **Copy Photos:** Place your photos into the `/.adds/photoframe/pictures` folder.
 4. **Configure NickelMenu:** Add the following line to your NickelMenu configuration file (`/.adds/nm/config`):
    ```text
    menu_item :main :PhotoFrame :cmd_spawn :quiet :/bin/sh -c "tr -d '\r' < /mnt/onboard/.adds/photoframe/photoframe.sh | /bin/sh"
