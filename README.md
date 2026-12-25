@@ -2,6 +2,10 @@
 
 A lightweight, standalone shell script that turns your **Kobo Clara Colour** (Kaleido 3 / MediaTek SoC) into a continuous digital photo frame using **FBInk** and **NickelMenu**.
 
+<p align="center">
+ <img width="240" height="320" alt="exit button" src="https://github.com/user-attachments/assets/0f612ada-1f7b-455f-860f-73928befda91" />
+</p>
+
 ---
 
 ## Features
@@ -53,9 +57,9 @@ Create the following directory structure inside your Kobo's onboard storage (`/m
 3. **Copy Files:** Place `photoframe.sh`, `fbink`, `config.txt`, and your `pictures/` folder into `/mnt/onboard/.adds/photoframe/`.
 4. **Configure NickelMenu:** Add the following line to your NickelMenu configuration file (`/.adds/nm/config`):
    ```text
-   menu_item :main :PhotoFrame :cmd_spawn :quiet :/bin/sh -c "tr -d \('\r' < /\)mnt/onboard/.adds/photoframe/photoframe.sh | /bin/sh"
+   menu_item :main :PhotoFrame :cmd_spawn :quiet :/bin/sh -c "tr -d '\r' < /mnt/onboard/.adds/photoframe/photoframe.sh | /bin/sh"
    ```
-   *(This command automatically strips Windows `\r` carriage returns before running the script).*
+   *(This command automatically strips Windows `\(\r\)` carriage returns before running the script).*
 5. **Safely eject** your Kobo from your computer.
 
 ---
